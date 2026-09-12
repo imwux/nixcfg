@@ -11,8 +11,6 @@
         "steam-unwrapped"
         "discord"
         "spotify"
-        "vscode"
-        "vscode-extension-ms-vscode-cpptools"
         "claude-code"
     ];
 

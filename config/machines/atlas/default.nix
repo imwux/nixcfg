@@ -11,10 +11,8 @@
     ];
 
     unfree = [
-        "vscode"
         "discord"
         "spotify"
-        "vscode-extension-ms-vscode-cpptools"
         "claude-code"
     ];
 

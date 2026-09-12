@@ -154,7 +154,6 @@
 
         programs.bemenu.enable = true;
         programs.alacritty.enable = true;
-        programs.vscode.enable = true;
         programs.zed-editor.enable = true;
     };
 }
