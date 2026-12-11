@@ -51,6 +51,9 @@ in
                 ".rustup"
                 ".claude"
 
+                # .cache
+                ".cache/Proton"
+
                 # .config
                 ".config/aseprite"
                 ".config/blender"
@@ -64,6 +67,7 @@ in
                 ".config/kicad"
                 ".config/OpenRGB"
                 ".config/OrcaSlicer"
+                ".config/Proton"
                 ".config/spotify"
                 ".config/uwsm"
                 ".config/vlc"
