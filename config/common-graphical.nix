@@ -78,7 +78,7 @@
 
             nautilus
 
-            gcr
+            gcr_4
             seahorse
 
             meld

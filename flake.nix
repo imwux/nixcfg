@@ -3,18 +3,18 @@
 
     inputs = {
         # nixpkgs
-        nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+        nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
         nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
         # Home manager
-        home-manager.url = "github:nix-community/home-manager/release-26.05";
+        home-manager.url = "github:nix-community/home-manager/release-26.11";
         home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
         # Impermanence
         impermanence.url = "github:nix-community/impermanence";
 
         # Lanzaboote (Secure Boot)
-        lanzaboote.url = "github:nix-community/lanzaboote/v1.0.0";
+        lanzaboote.url = "github:nix-community/lanzaboote/v1.2.0";
         lanzaboote.inputs.nixpkgs.follows = "nixpkgs";
 
         # NixOS Private Configuration
