@@ -57,7 +57,6 @@
         alsa.enable = true;
         alsa.support32Bit = true;
         pulse.enable = true;
-        jack.enable = true;
     };
 
     programs.firefox.enable = true;
@@ -131,6 +130,7 @@
         services.cliphist.enable = true;
 
         home.pointerCursor = {
+            enable = true;
             name = "phinger-cursors-dark";
             package = pkgs.phinger-cursors;
             size = 32;

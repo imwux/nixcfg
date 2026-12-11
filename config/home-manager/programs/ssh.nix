@@ -1,8 +1,8 @@
 { ... }:
 {
     programs.ssh.enableDefaultConfig = false;
-    programs.ssh.matchBlocks = {
-        "*".setEnv = {
+    programs.ssh.settings = {
+        "*".SetEnv = {
             TERM = "xterm-256color";
         };
     };
