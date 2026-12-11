@@ -60,6 +60,7 @@
     };
 
     programs.firefox.enable = true;
+    programs.dconf.enable = true;
 
     security.pam.services = {
         login.enableGnomeKeyring = true;
@@ -151,6 +152,8 @@
                 name = "Adwaita";
             };
         };
+
+        dconf.settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
 
         programs.bemenu.enable = true;
         programs.alacritty.enable = true;
