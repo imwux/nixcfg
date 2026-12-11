@@ -1,6 +1,7 @@
 {
     config,
     lib,
+    inputs,
     ...
 }:
 let
@@ -11,6 +12,10 @@ let
     };
 in
 {
+    imports = [
+        inputs.amd-xdna-nix.nixosModules.default
+    ];
+
     nixpkgs.hostPlatform = "x86_64-linux";
 
     networking.useDHCP = lib.mkDefault true;
@@ -127,6 +132,8 @@ in
             enable = true;
             enable32Bit = true;
         };
+
+        amdnpu.enable = true;
 
         cpu.amd.updateMicrocode = config.hardware.enableRedistributableFirmware;
     };

@@ -1,6 +1,7 @@
 {
     pkgs,
     lib,
+    inputs,
     ...
 }:
 {
@@ -8,12 +9,14 @@
         ./hardware.nix
         ../../common-graphical.nix
         ../../nixos/impermanence.nix
+        inputs.fastflowlm-nix.nixosModules.default
     ];
 
     unfree = [
         "discord"
         "spotify"
         "claude-code"
+        "open-webui"
     ];
 
     time.timeZone = "Europe/Helsinki";
@@ -29,6 +32,16 @@
     services.playerctld.enable = true;
 
     services.blueman.enable = true;
+
+    services.fastflowlm = {
+        enable = false;
+        model = "llama3.2:1b";
+        port = 52625;
+    };
+    systemd.services.fastflowlm.serviceConfig.LimitMEMLOCK = "28G";
+
+    systemd.services.fastflowlm.environment.FLM_MODELINFO_PATH = "${inputs.fastflowlm-nix.packages.x86_64-linux.default.src}/src/model_info.json";
+    environment.variables.FLM_MODELINFO_PATH = "${inputs.fastflowlm-nix.packages.x86_64-linux.default.src}/src/model_info.json";
 
     home-manager.users.wux = {
         home.packages = with pkgs; [

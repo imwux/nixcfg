@@ -21,6 +21,13 @@
         nixcfg-private.url = "git+ssh://git@github.com/imwux/nixcfg-private.git?ref=main";
         nixcfg-private.inputs.nixpkgs.follows = "nixpkgs";
         nixcfg-private.inputs.home-manager.follows = "home-manager";
+
+        # Atlas NPU Setup
+        amd-xdna-nix.url = "github:michnicki/amd-xdna-nix";
+        fastflowlm-nix = {
+            url = "github:michnicki/fastflowlm-nix";
+            inputs.amd-xdna.follows = "amd-xdna-nix";
+        };
     };
 
     outputs =
